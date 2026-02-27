@@ -12,7 +12,6 @@
 
 AISAC JOSE K is a Red Hat Certified System Administrator (RHCSA) and a passionate cloud-native enthusiast specializing in Docker, Kubernetes, and Linux system administration. Currently a final-year B.Tech Computer Science student at Christ College of Engineering, he has a solid foundation in Python and full-stack MERN development. AISAC is seeking opportunities to contribute to scalable cloud-based solutions and Linux server management.
 
-- 🏢 Working at **** in **Thrissur, Kerala, India**
 - 🌱 Currently learning **Advanced cloud-native technologies and full-stack development methodologies.**
 - 💬 Ask me about **Linux system administration, cloud-native technologies, full-stack development with MERN.**
 - ⚡ Winner of an Idea Pitching Competition and First Runner-up in an Intercollege Hackathon.
